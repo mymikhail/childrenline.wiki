@@ -1,4 +1,5 @@
-`class CURL
+`
+class CURL
 {
 	private $user_agent = 'Mozilla/5.0 (X11; Linux i686) AppleWebKit/535.1 (KHTML, like Gecko) Ubuntu/10.10 Chromium/14.0.835.202 Chrome/14.0.835.202 Safari/535.1';
 
@@ -158,10 +159,11 @@ try
 
 	}
 	else
-		throw new Exception("Not flibusta.net!!!");
+		throw new Exception("Not www.net!!!");
 
 } catch (Exception $e) {
 	header('HTTP/1.1 301 Moved Permanently');
 	header('Location: ' . $url);
 	exit;
-}`
+}
+`
